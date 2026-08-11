@@ -1,21 +1,20 @@
-# Commitodoro — Timer
+# Commitodoro — Pomodoro Timer
 
-Commitodoro adalah aplikasi Pomodoro Timer modern dengan tampilan neon cyberpunk futuristik untuk membantu meningkatkan fokus dan produktivitas.
+Commitodoro is a modern Pomodoro timer with a futuristic neon cyberpunk interface designed to help improve focus and productivity.
 
 ---
 
 ## ✨ Features
 
-- Neon cyberpunk UI
-- Focus / Short Break / Long Break mode
+- Focus, Short Break, and Long Break modes
 - Animated digital timer
-- Session tracker
+- Session tracking
 - Keyboard shortcut support
 - Daily focus statistics
-- Task management system
-- Sound notification
+- Task management
+- Sound notifications
 - Responsive mobile layout
-- LocalStorage persistence
+- `localStorage` persistence
 - Dynamic accent color switching
 - Futuristic glassmorphism design
 
@@ -31,47 +30,46 @@ Commitodoro adalah aplikasi Pomodoro Timer modern dengan tampilan neon cyberpunk
 
 ## 🎨 UI Highlights
 
-- Glow neon effects
+- Neon glow effects
 - Animated background grid
 - Floating glow orbs
-- Glassmorphism inspired cards
-- Orbitron futuristic typography
+- Glassmorphism-inspired cards
+- Orbitron-inspired futuristic typography
 - Dynamic timer animations
 - Smooth UI transitions
-- Cyberpunk inspired interface
+- Cyberpunk-inspired interface
 
 ---
 
 ## ⌨ Keyboard Shortcuts
 
-| Key | Action |
-|------|--------|
+| Key   | Action              |
+|-------|---------------------|
 | Space | Start / Pause timer |
 
 ---
 
-## 📦 Installation
+## 🚀 Getting Started
 
-Clone repository:
-
-```bash
-git clone https://github.com/ZippyNx/commitodoro.git
-```
-
-Open project:
+### Clone the repository
 
 ```bash
-index.html
+git clone https://github.com/zippynx/commitodoro.git
+cd commitodoro
 ```
 
-No dependencies or build tools required.
+### Run the project
+
+Open `index.html` directly in your browser.
+
+No dependencies or build tools are required.
 
 ---
 
 ## 📁 Project Structure
 
-```txt
-Commitodoro-Timer/
+```text
+commitodoro/
 │
 ├── assets/
 │   └── favicon/
@@ -81,7 +79,6 @@ Commitodoro-Timer/
 │       └── site.webmanifest
 │
 ├── index.html
-├── LICENSE
 ├── README.md
 ├── script.js
 └── style.css
@@ -93,15 +90,9 @@ Commitodoro-Timer/
 
 - Browser notifications
 - Focus analytics chart
-- Theme customization
+- Full theme customization
 - Ambient background music
 - PWA support
 - Cloud synchronization
 - Custom timer presets
 - Productivity streak system
-
----
-
-## 📄 License
-
-MIT License © M. Aziep Musafira 2026
